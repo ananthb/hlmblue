@@ -25,8 +25,8 @@ npm run build     # -> dist/  (elm make + esbuild)
 npm test          # the codec suite (elm-test)
 ```
 
-Cloudflare Pages runs exactly this (`npm ci` + `npm run build`, output `dist/`)
-on every push to `main` and deploys it. Nothing is committed but source.
+GitHub Actions runs this (`npm ci`, `npm test`, `npm run build`, output `dist/`)
+on every push to `main` and deploys it to GitHub Pages. Nothing is committed but source.
 
 Note: `elm@0.19.2-0` is a real npm release that downloads the 0.19.2 binary on
 install; locally you can also build with `nix shell nixpkgs#elmPackages.elm

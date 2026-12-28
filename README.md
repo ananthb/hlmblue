@@ -21,7 +21,7 @@ integration pins one, or forces the host's own adapter.
 
 ## Web app
 
-**[hlm.blue](https://hlm.blue)** — a Web Bluetooth remote. Chrome or Edge, with
+**[ananthb.github.io/hlmblue](https://ananthb.github.io/hlmblue/)** — a Web Bluetooth remote. Chrome or Edge, with
 the A/C in Bluetooth range.
 
 ## Licence
